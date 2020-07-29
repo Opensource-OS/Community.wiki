@@ -9,11 +9,18 @@
 * 티맥스 : GTK 3.7
 
 > GTK 3.24 하위호환성
-  * GTK 3.24 환경에서의 GTK 3.7 기준 응용 애플리케이션 실행 여부
-     * GTK 특성 상 메이저 업데이트(ex. 2.x -> 3.x)가 아닌 이상은 같은 메이저 버전간의 하위 호환성을 보장
-     * 문제가 발생하는 경우, GTK 내 Migration Guide를 통해 어떤 부분이 변경되었고 어떻게 수정해야 할지를 알려주는 웹 페이지가 존재
-     * [세부 버전별 Migration가이드 참조](https://developer.gnome.org/gtk3/stable/gtk-migrating-3-x-to-y.html)
-  * GTK3.7 ~ 3.24 Release Note 분석 결과
-     * 각 버전의 Release Note분석 실시
-     * [변경사항 확인](https://github.com/Opensource-OS/OpenOS_Community/blob/master/01.%20data/Overview%20of%20Changes%20In%20GTK_v1.0.pdf)
+
+  `* GTK 3.24 환경에서의 GTK 3.7 기준 응용 애플리케이션 실행 여부`
+
+      .GTK 특성 상 메이저 업데이트(ex. 2.x -> 3.x)가 아닌 이상은 같은 메이저 버전간의 하위 호환성을 보장
+
+      .문제가 발생하는 경우, GTK 내 Migration Guide를 통해 어떤 부분이 변경되었고 어떻게 수정해야 할지를 알려주는 웹 페이지가 존재
+
+      .[세부 버전별 Migration가이드 참조](https://developer.gnome.org/gtk3/stable/gtk-migrating-3-x-to-y.html)
+
+  `* GTK3.7 ~ 3.24 Release Note 분석 결과`
+
+      .각 버전의 Release Note분석 실시`
+
+      .[변경사항 확인](https://github.com/Opensource-OS/OpenOS_Community/blob/master/01.%20data/Overview%20of%20Changes%20In%20GTK_v1.0.pdf)`
 
