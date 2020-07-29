@@ -22,5 +22,5 @@
 
       * 각 버전의 Release Note분석 실시
 
-      * [변경사항 확인](https://github.com/Opensource-OS/OpenOS_Community/blob/master/01.%20data/Overview%20of%20Changes%20In%20GTK_v1.0.pdf)`
+      * [변경사항 확인](https://github.com/Opensource-OS/OpenOS_Community/blob/master/01.%20data/Overview%20of%20Changes%20In%20GTK_v1.0.pdf)
 
