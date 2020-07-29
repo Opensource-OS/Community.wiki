@@ -15,5 +15,5 @@
      * [세부 버전별 Migration가이드 참조](https://developer.gnome.org/gtk3/stable/gtk-migrating-3-x-to-y.html)
   * GTK3.7 ~ 3.24 Release Note 분석 결과
      * 각 버전의 Release Note분석 실시
-     * 
+     * [변경사항 확인](https://github.com/Opensource-OS/OpenOS_Community/blob/master/01.%20data/Overview%20of%20Changes%20In%20GTK_v1.0.pdf)
 
