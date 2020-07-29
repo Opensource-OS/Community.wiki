@@ -6,7 +6,7 @@
 **02. GTK**
 * 구름 : GTK 3.24
 * 하모니카 : GTK 3.7
-* 티맥스 : GTK 3.7
+* 티맥스 : GTK 3.7 (3.24.5-1 installed_7월29일 기준)
 
 `GTK 3.24 하위호환성`
 
@@ -23,4 +23,17 @@
       * 각 버전의 Release Note분석 실시
 
       * [변경사항 확인](https://github.com/Opensource-OS/OpenOS_Community/blob/master/01.%20data/Overview%20of%20Changes%20In%20GTK_v1.0.pdf)
+
+`망간파일전송-한싹시스템 설치환경`
+   * GTK3.20 이상
+      * 구름 3.24
+      * 티맥스 3.24
+      * 하모니카 (확인 필요)
+   * WEBKIT GTK2.28
+      * 구름 (확인 필요)
+      * 티맥스 (repo에 있는 lib install로 추가만 하면 바로 사용가능)
+      * 하모니카 (확인 필요)
+   * Gstreamer 1.16.2
+      * 티맥스 1.14.4-1 installed
+         * 16버전은 커널5.X 의존성이 있어 한싹시스템에서 조정이 필요
 
