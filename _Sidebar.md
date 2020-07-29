@@ -6,6 +6,6 @@
 
 **02. 회의록**
 
-* [7월29일_회의내용]( https://github.com/Opensource-OS/OpenOS_Community/wiki/0729_%EC%A7%80%EC%9D%B8%EC%86%8C%ED%94%84%ED%8A%B8)
+* [7월29일_지인소프트]( https://github.com/Opensource-OS/OpenOS_Community/wiki/0729_%EC%A7%80%EC%9D%B8%EC%86%8C%ED%94%84%ED%8A%B8)
 
 
