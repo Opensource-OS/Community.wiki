@@ -16,4 +16,6 @@
 **03. 개발환경 표준화**
 * [7월29일_개발환경 표준현황](https://github.com/Opensource-OS/OpenOS_Community/wiki/20200729_Standard-ENV)
 
+**04. 과기부 시범운영 테스트 시나리오**
+
 
