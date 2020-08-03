@@ -27,5 +27,6 @@
 * [넷맨](https://github.com/Opensource-OS/OpenOS_Community/wiki/TS_%EB%84%B7%EB%A7%A8)
 * [이스트소프트](https://github.com/Opensource-OS/OpenOS_Community/wiki/TS_%EC%9D%B4%EC%8A%A4%ED%8A%B8%EC%86%8C%ED%94%84%ED%8A%B8)
 * [아신아이](https://github.com/Opensource-OS/OpenOS_Community/wiki/TS_%EC%95%84%EC%8B%A0%EC%95%84%EC%9D%B4)
+* [지니언스](https://github.com/Opensource-OS/OpenOS_Community/wiki/TS_%EC%A7%80%EB%8B%88%EC%96%B8%EC%8A%A4)
 
 
