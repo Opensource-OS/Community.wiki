@@ -12,7 +12,7 @@
 * [7월30일_지니언스](https://github.com/Opensource-OS/OpenOS_Community/wiki/20200730_%EC%A7%80%EB%8B%88%EC%96%B8%EC%8A%A4)
 * [7월31일_넷맨](https://github.com/Opensource-OS/OpenOS_Community/wiki/20200731_%EB%84%B7%EB%A7%A8)
 * [7월31일_이스트소프트](https://github.com/Opensource-OS/OpenOS_Community/wiki/20200731_%EC%9D%B4%EC%8A%A4%ED%8A%B8%EC%86%8C%ED%94%84%ED%8A%B8)
-* [8월4일](https://github.com/Opensource-OS/OpenOS_Community/wiki/20200804_%EC%95%84%EC%8B%A0%EC%95%84%EC%9D%B4)
+* [8월4일_아신아이](https://github.com/Opensource-OS/OpenOS_Community/wiki/20200804_%EC%95%84%EC%8B%A0%EC%95%84%EC%9D%B4)
 
 **03. 개발환경 표준화**
 * [7월29일_개발환경 표준현황](https://github.com/Opensource-OS/OpenOS_Community/wiki/20200729_Standard-ENV)
