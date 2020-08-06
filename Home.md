@@ -4,16 +4,19 @@
 
 * [Home]( https://github.com/Opensource-OS/OpenOS_Community/wiki)
 
-**01. 공지사항**
+**A. 공통**
+1. [공지사항] : 협의체 관련 공지
+1. [회의록] : 협의체 관련 회의록
+1. [개발환경] : 보안 효율적인 개발을 위한 환경 표준 관련
+1. [사용환경] : 사용자 응용SW 환경 - 각 개방형OS 3사별
 
-**02. 회의록**
+**B. 업체별**
+1. [하모니카] : 하모니카OS 주요 안건 및 내용 공유
+1. [한컴구름] : 한컴구름 주요 안건 및 내용 공유
+1. [티맥스OS] : 티맥스OS 주요 안건 및 내용 공유
+1. [보안SW] : 업체별 주요 안건 및 내용 공유
 
-* [일자별 회의록](https://github.com/Opensource-OS/OpenOS_Community/wiki/02.-%ED%9A%8C%EC%9D%98%EB%A1%9D-list)
-
-**03. 개발환경 표준화**
-* [7월29일_개발환경 표준현황](https://github.com/Opensource-OS/OpenOS_Community/wiki/20200729_Standard-ENV)
-
-**04. 시범운영 테스트 시나리오**
-* [업체별 시나리오](https://github.com/Opensource-OS/OpenOS_Community/wiki/TS_list)
+**C. 시범운영**
+1. [테스트시나리오] : 업체별 테스트 시나리오(담당자 확인 후 내용 보완)
 
 
