@@ -14,6 +14,7 @@
 * [7월31일_이스트소프트](https://github.com/Opensource-OS/OpenOS_Community/wiki/20200731_%EC%9D%B4%EC%8A%A4%ED%8A%B8%EC%86%8C%ED%94%84%ED%8A%B8)
 * [8월4일_아신아이](https://github.com/Opensource-OS/OpenOS_Community/wiki/20200804_%EC%95%84%EC%8B%A0%EC%95%84%EC%9D%B4)
 * [8월5일_한싹](https://github.com/Opensource-OS/OpenOS_Community/wiki/20200805_%ED%95%9C%EC%8B%B9)
+* [8월6일_마크애니](https://github.com/Opensource-OS/Community/wiki/20200806_%EB%A7%88%ED%81%AC%EC%95%A0%EB%8B%88)
 
 **03. 개발환경 표준화**
 * [7월29일_개발환경 표준현황](https://github.com/Opensource-OS/OpenOS_Community/wiki/20200729_Standard-ENV)
