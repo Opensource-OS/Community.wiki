@@ -1,8 +1,5 @@
 개방형OS 활성화 협의체를 위한 Wiki 입니다.
 
-**wiki**
-
-* [Home]( https://github.com/Opensource-OS/OpenOS_Community/wiki)
 
 **A. 공통**
 1. [공지사항] : 협의체 관련 공지
