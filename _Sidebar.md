@@ -7,6 +7,7 @@
 1. [회의록](https://github.com/Opensource-OS/Community/wiki/2.-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 1. [개발환경](https://github.com/Opensource-OS/Community/wiki/3.-%EA%B0%9C%EB%B0%9C%ED%99%98%EA%B2%BD)
 1. [사용환경](https://github.com/Opensource-OS/Community/wiki/4.-%EC%82%AC%EC%9A%A9%ED%99%98%EA%B2%BD)
+1. [문의사항]
 
 **B. 업체별**
 1. [하모니카](https://github.com/Opensource-OS/Community/wiki/1.-%ED%95%98%EB%AA%A8%EB%8B%88%EC%B9%B4)
