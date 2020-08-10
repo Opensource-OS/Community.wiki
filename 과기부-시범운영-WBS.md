@@ -2,3 +2,5 @@
 
 
 * [파일 링크](https://github.com/Opensource-OS/Community/blob/master/02.data/WBS_Github.xlsx)
+
+* [파일 링크](/Opensource-OS/Community/blob/master/02.data/WBS_Github.xlsx?raw=true)
