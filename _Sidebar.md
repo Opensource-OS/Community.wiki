@@ -9,6 +9,7 @@
 **B. 개방형 OS 개발 및 사용 환경**
 1. [개발환경](https://github.com/Opensource-OS/Community/wiki/3.-%EA%B0%9C%EB%B0%9C%ED%99%98%EA%B2%BD)
 1. [사용환경](https://github.com/Opensource-OS/Community/wiki/4.-%EC%82%AC%EC%9A%A9%ED%99%98%EA%B2%BD)
+1. [FAQ](https://github.com/Opensource-OS/Community/wiki/FAQ)
 
 **C. 개방형 OS SW별 현황**
 1. [하모니카](https://github.com/Opensource-OS/Community/wiki/1.-%ED%95%98%EB%AA%A8%EB%8B%88%EC%B9%B4)
