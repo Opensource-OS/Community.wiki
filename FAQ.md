@@ -1,1 +1,1 @@
-1.[공직자통합메일]
+1.[개방형OS에서 작동하지 않는 공직자통합메일 관련](https://github.com/Opensource-OS/Community/wiki/hancom-mail)
