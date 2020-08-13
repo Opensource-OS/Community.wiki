@@ -18,5 +18,3 @@
 
 **D. 개방형 OS 업무환경 도입 기관/기업 현황**
 1. [과기정통부](https://github.com/Opensource-OS/Community/wiki/%EA%B3%BC%EA%B8%B0%EC%A0%95%ED%86%B5%EB%B6%80)
-1. [우정사업본부](https://github.com/Opensource-OS/Community/wiki/%EC%9A%B0%EC%A0%95%EC%82%AC%EC%97%85%EB%B3%B8%EB%B6%80)
-1. [국민건강보험공단](https://github.com/Opensource-OS/Community/wiki/%EA%B5%AD%EB%AF%BC%EA%B1%B4%EA%B0%95%EB%B3%B4%ED%97%98%EA%B3%B5%EB%8B%A8)
