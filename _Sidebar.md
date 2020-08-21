@@ -16,5 +16,5 @@
 1. [한컴구름](https://github.com/Opensource-OS/Community/wiki/2.-%ED%95%9C%EC%BB%B4%EA%B5%AC%EB%A6%84)
 1. [티맥스OS](https://github.com/Opensource-OS/Community/wiki/3.-%ED%8B%B0%EB%A7%A5%EC%8A%A4OS)
 
-**D. 개방형 OS 업무환경 도입 기관/기업 현황**
+**D. 개방형 OS 도입 기관/기업 현황**
 1. [과기정통부](https://github.com/Opensource-OS/Community/wiki/%EA%B3%BC%EA%B8%B0%EC%A0%95%ED%86%B5%EB%B6%80)
