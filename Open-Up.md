@@ -2,7 +2,7 @@
 
 [1.시범운영 테스트 시나리오](#1.시범)
 
-[2. 과기부 시범운영 표준커널(4.19 ver) 다운로드 링크](#2.링크)
+[2. Open Up 시범운영 표준커널(4.19 ver) 다운로드 링크](#2.링크)
 
 [3. Open UP 테스트베드 설치 일정](#3.open)
 
@@ -24,7 +24,7 @@
 * [마크애니](https://github.com/Opensource-OS/Community/wiki/TS_%EB%A7%88%ED%81%AC%EC%95%A0%EB%8B%88)
 
 
-## 2. 과기부 시범운영 표준커널(4.19 ver) 다운로드 링크 (20년8월21일 기준) <a id="2.링크"></a>
+## 2. Open Up 시범운영 표준커널(4.19 ver) 다운로드 링크 (20년8월21일 기준) <a id="2.링크"></a>
    * [하모니카](http://gofile.me/4mEYi/CWzhlpTWZ)
    * [한컴구름](https://www.hancom.com/cs_center/csDownload.do?gnb0=25&gnb1=80#patch17)
    `별도 회원가입 필요`
