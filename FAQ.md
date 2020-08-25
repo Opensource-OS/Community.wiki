@@ -1,5 +1,5 @@
 * 한컴구름   
-   * [개방형OS에서 공직자통합메일 사용방법](https://github.com/Opensource-OS/Community/wiki/hancom-mail)
+   * [개방형OS에서 공직자통합메일 사용방법](https://github.com/Opensource-OS/Community/wiki/%ED%95%9C%EC%BB%B4%EA%B5%AC%EB%A6%84OS%EC%97%90%EC%84%9C-%EA%B3%B5%EC%A7%81%EC%9E%90%ED%86%B5%ED%95%A9%EB%A9%94%EC%9D%BC-%EC%82%AC%EC%9A%A9%EB%B0%A9%EB%B2%95)
 
 * 하모니카
    * [Wine Office(Excel) view install](https://github.com/Opensource-OS/Community/blob/master/02.%EC%9E%90%EB%A3%8C%EC%8B%A4/HamoniKR%20-%20%EC%99%80%EC%9D%B8%EB%B0%8F%EC%98%A4%ED%94%BC%EC%8A%A4(%EC%97%91%EC%85%80)%EB%B7%B0%EC%96%B4%EC%84%A4%EC%B9%98.pdf)
