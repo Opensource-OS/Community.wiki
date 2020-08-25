@@ -12,9 +12,9 @@
 1. [FAQ](https://github.com/Opensource-OS/Community/wiki/FAQ)
 
 **C. 개방형 OS SW별 현황**
-1. [하모니카](https://github.com/Opensource-OS/Community/wiki/1.-%ED%95%98%EB%AA%A8%EB%8B%88%EC%B9%B4)
+1. [하모니카OS](https://github.com/Opensource-OS/Community/wiki/1.-%ED%95%98%EB%AA%A8%EB%8B%88%EC%B9%B4)
 1. [한컴구름](https://github.com/Opensource-OS/Community/wiki/2.-%ED%95%9C%EC%BB%B4%EA%B5%AC%EB%A6%84)
-1. [티맥스OS](https://github.com/Opensource-OS/Community/wiki/3.-%ED%8B%B0%EB%A7%A5%EC%8A%A4OS)
+1. [티맥스OS OE](https://github.com/Opensource-OS/Community/wiki/3.-%ED%8B%B0%EB%A7%A5%EC%8A%A4OS)
 
 **D. 개방형 OS 도입 기관/기업 현황**
 1. [Open Up](https://github.com/Opensource-OS/Community/wiki/Open-Up)
