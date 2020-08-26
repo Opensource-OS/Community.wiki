@@ -1,6 +1,10 @@
-**한컴구름OS에서 구름브라우저로 진행했으며, 아래는 요약사항입니다.(한컴 박기정부장)**
+**한컴구름에서 구름브라우저 사용**
 
-
+1. 선행 설치파일 준비
+   * $sudo apt-get update
+   * $sudo apt-get install ethtool net-tools libnss3 libnss3-tools cpuid dconf-tools
+   * dconf-cli hdparm
+   * $sudo apt-get install --fix-broken
 
 1. 공직자통합메일(https://mail.korea.kr) 사이트의 보안 프로그램 중, anysign4pc_linux_x86_64.deb (ubuntu 용 64bit deb 파일) 을 다운로드 합니다.
 
