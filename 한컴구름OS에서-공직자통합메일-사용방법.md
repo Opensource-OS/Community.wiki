@@ -2,9 +2,9 @@
 
 1. 선행 설치파일 준비
    * $sudo apt-get update
-   * $sudo apt-get install ethtool net-tools libnss3 libnss3-tools cpuid dconf-tools
-   * dconf-cli hdparm
+   * $sudo apt-get install ethtool net-tools libnss3 libnss3-tools cpuid dconf-tools dconf-cli hdparm
    * $sudo apt-get install --fix-broken
+   ![1 선행](https://user-images.githubusercontent.com/68671972/91386648-6febea80-e86e-11ea-93c5-e312fd1faef4.png)
 
 1. 공직자통합메일(https://mail.korea.kr) 사이트의 보안 프로그램 중, anysign4pc_linux_x86_64.deb (ubuntu 용 64bit deb 파일) 을 다운로드 합니다.
 
