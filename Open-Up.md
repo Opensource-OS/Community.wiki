@@ -11,7 +11,7 @@
 ## 1. 시범운영 테스트 시나리오 <a id="1.시범"></a>
 
 * [하모니카](https://github.com/Opensource-OS/OpenOS_Community/wiki/TS_%ED%95%98%EB%AA%A8%EB%8B%88%EC%B9%B4)
-* [티맥스OE](https://github.com/Opensource-OS/OpenOS_Community/wiki/TS_%ED%8B%B0%EB%A7%A5%EC%8A%A4OE)
+* [티맥스OS OE](https://github.com/Opensource-OS/OpenOS_Community/wiki/TS_%ED%8B%B0%EB%A7%A5%EC%8A%A4OE)
 * [한컴구름](https://github.com/Opensource-OS/OpenOS_Community/wiki/TS_%ED%95%9C%EC%BB%B4%EA%B5%AC%EB%A6%84)
 * [안랩](https://github.com/Opensource-OS/OpenOS_Community/wiki/TS_%EC%95%88%EB%9E%A9)
 * [윤디스크](https://github.com/Opensource-OS/OpenOS_Community/wiki/TS_%EC%9C%A4%EB%94%94%EC%8A%A4%ED%81%AC)
