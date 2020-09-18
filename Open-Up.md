@@ -15,7 +15,7 @@
 * [한컴구름](https://github.com/Opensource-OS/OpenOS_Community/wiki/TS_%ED%95%9C%EC%BB%B4%EA%B5%AC%EB%A6%84)
 * [안랩](https://github.com/Opensource-OS/OpenOS_Community/wiki/TS_%EC%95%88%EB%9E%A9)
 * [윤디스크](https://github.com/Opensource-OS/OpenOS_Community/wiki/TS_%EC%9C%A4%EB%94%94%EC%8A%A4%ED%81%AC)
-* [한싹](https://github.com/Opensource-OS/OpenOS_Community/wiki/TS_%ED%95%9C%EC%8B%B9)
+* [한싹시스템](https://github.com/Opensource-OS/OpenOS_Community/wiki/TS_%ED%95%9C%EC%8B%B9)
 * [지인소프트](https://github.com/Opensource-OS/OpenOS_Community/wiki/TS_%EC%A7%80%EC%9D%B8)
 * [넷맨](https://github.com/Opensource-OS/OpenOS_Community/wiki/TS_%EB%84%B7%EB%A7%A8)
 * [이스트소프트](https://github.com/Opensource-OS/OpenOS_Community/wiki/TS_%EC%9D%B4%EC%8A%A4%ED%8A%B8%EC%86%8C%ED%94%84%ED%8A%B8)
