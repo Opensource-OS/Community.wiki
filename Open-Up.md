@@ -25,7 +25,7 @@
 
 
 ## 2. Open Up 시범운영 표준커널(4.19 ver) 다운로드 링크 (20년8월21일 기준) <a id="2.링크"></a>
-   * [하모니카OS](http://gofile.me/4mEYi/CWzhlpTWZ)
+   * [하모니카OS](http://gofile.me/4mEYi/cMsh6LKUn)
    * [한컴구름](https://www.hancom.com/cs_center/csDownload.do?gnb0=25&gnb1=80#patch17)
    `별도 회원가입 필요`
    * [티맥스OS OE](https://tmaxanc.com/#!/download/TmaxOSOE/product?page=1)
