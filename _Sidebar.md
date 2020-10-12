@@ -4,7 +4,7 @@
 
 **A. 공지사항**
 1. [공지사항](https://github.com/Opensource-OS/Community/wiki/1.-%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD)
-1. [활동이력](https://github.com/Opensource-OS/Community/wiki/2.-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+1. [활동이력](https://github.com/Opensource-OS/Community/wiki/2.-%ED%99%9C%EB%8F%99%EC%9D%B4%EB%A0%A5)
 
 **B. 개방형 OS 개발 및 사용 환경**
 1. [개발환경](https://github.com/Opensource-OS/Community/wiki/3.-%EA%B0%9C%EB%B0%9C%ED%99%98%EA%B2%BD)
